@@ -1,8 +1,0 @@
-2026-12-28T13:21:57Z | INFO | Starting parse for input=/home/antigravity/swynex-task01-parse-invoice-csv/input/synthetic/synthetic-missing-fields.csv
-2026-12-28T13:21:57Z | WARNING | MALFORMED | line=3 | invoice_id=<missing> | reasons=invoice_id is missing | raw=['', '2026-06-02', 'Customer Code 2', '2', '80', '5']
-2026-12-28T13:21:57Z | WARNING | MALFORMED | line=4 | invoice_id=SYN-M003 | reasons=date is missing | raw=['SYN-M003', '', 'Customer Code 3', '5', '95', '8']
-2026-12-28T13:21:57Z | WARNING | MALFORMED | line=5 | invoice_id=SYN-M004 | reasons=customer_code is missing | raw=['SYN-M004', '2026-06-04', '', '4', '60', '12']
-2026-12-28T13:21:57Z | WARNING | MALFORMED | line=6 | invoice_id=SYN-M005 | reasons=quantity is missing | raw=['SYN-M005', '2026-06-05', 'Customer Code 5', '', '150', '15']
-2026-12-28T13:21:57Z | WARNING | MALFORMED | line=7 | invoice_id=SYN-M006 | reasons=unit_price is missing | raw=['SYN-M006', '2026-06-06', 'Customer Code 1', '1', '', '7']
-2026-12-28T13:21:57Z | WARNING | MALFORMED | line=8 | invoice_id=SYN-M007 | reasons=tax_rate is missing | raw=['SYN-M007', '2026-06-07', 'Customer Code 2', '6', '210', '']
-2026-12-28T13:21:57Z | INFO | SUMMARY | total_rows=8 | valid_rows=2 | malformed_rows=6 | output_csv=/home/antigravity/swynex-task01-parse-invoice-csv/output/validation/t02-missing-fields-parsed.csv | output_json=<none>

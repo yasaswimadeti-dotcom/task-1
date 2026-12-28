@@ -1,0 +1,12 @@
+2026-12-28T17:07:06Z | INFO | Starting parse for input=input/synthetic/synthetic-constraint-violations.csv
+2026-12-28T17:07:06Z | WARNING | MALFORMED | line=4 | invoice_id=SYN-C003 | reasons=date is not a valid calendar date (got '2026-02-30') | raw=['SYN-C003', '2026-02-30', 'Customer Code 3', '2', '100', '10']
+2026-12-28T17:07:06Z | WARNING | MALFORMED | line=5 | invoice_id=SYN-C004 | reasons=date must match YYYY-MM-DD (got '01/15/2026') | raw=['SYN-C004', '01/15/2026', 'Customer Code 4', '3', '75', '5']
+2026-12-28T17:07:06Z | WARNING | MALFORMED | line=6 | invoice_id=SYN-C005 | reasons=quantity must be greater than 0 (got 0) | raw=['SYN-C005', '2026-06-12', 'Customer Code 5', '0', '50', '10']
+2026-12-28T17:07:06Z | WARNING | MALFORMED | line=7 | invoice_id=SYN-C006 | reasons=quantity must be greater than 0 (got -5) | raw=['SYN-C006', '2026-06-13', 'Customer Code 1', '-5', '50', '10']
+2026-12-28T17:07:06Z | WARNING | MALFORMED | line=8 | invoice_id=SYN-C007 | reasons=quantity must be an integer (got '2.5') | raw=['SYN-C007', '2026-06-14', 'Customer Code 2', '2.5', '50', '10']
+2026-12-28T17:07:06Z | WARNING | MALFORMED | line=9 | invoice_id=SYN-C008 | reasons=unit_price must be greater than 0 (got '-50') | raw=['SYN-C008', '2026-06-15', 'Customer Code 3', '2', '-50', '10']
+2026-12-28T17:07:06Z | WARNING | MALFORMED | line=10 | invoice_id=SYN-C009 | reasons=unit_price must be a finite number (got 'NaN') | raw=['SYN-C009', '2026-06-16', 'Customer Code 4', '2', 'NaN', '10']
+2026-12-28T17:07:06Z | WARNING | MALFORMED | line=11 | invoice_id=SYN-C010 | reasons=tax_rate must be between 0 and 100 inclusive (got '125') | raw=['SYN-C010', '2026-06-17', 'Customer Code 5', '2', '100', '125']
+2026-12-28T17:07:06Z | WARNING | MALFORMED | line=12 | invoice_id=SYN-C011 | reasons=tax_rate must be between 0 and 100 inclusive (got '-2') | raw=['SYN-C011', '2026-06-18', 'Customer Code 1', '2', '100', '-2']
+2026-12-28T17:07:06Z | WARNING | MALFORMED | line=13 | invoice_id=SYN-C001 | reasons=invoice_id is duplicated ('SYN-C001') | raw=['SYN-C001', '2026-06-19', 'Customer Code 2', '1', '90', '10']
+2026-12-28T17:07:06Z | INFO | SUMMARY | total_rows=12 | valid_rows=2 | malformed_rows=10 | output_csv=output/validation/t03-constraint-violations-parsed.csv | output_json=<none>

@@ -1,0 +1,3 @@
+2026-12-28T17:07:06Z | INFO | Starting parse for input=input/synthetic/synthetic-header-only.csv
+2026-12-28T17:07:06Z | WARNING | Input CSV contains header only (0 data rows)
+2026-12-28T17:07:06Z | INFO | SUMMARY | total_rows=0 | valid_rows=0 | malformed_rows=0 | output_csv=output/validation/t05-header-only-parsed.csv | output_json=<none>

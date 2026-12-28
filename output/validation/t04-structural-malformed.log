@@ -1,0 +1,5 @@
+2026-12-28T17:07:06Z | INFO | Starting parse for input=input/synthetic/synthetic-structural-malformed.csv
+2026-12-28T17:07:06Z | WARNING | MALFORMED | line=3 | invoice_id=SYN-S002 | reasons=Expected 6 columns, found 4 | raw=['SYN-S002', '2026-06-21', 'Customer Code 2', '5']
+2026-12-28T17:07:06Z | WARNING | MALFORMED | line=4 | invoice_id=SYN-S003 | reasons=Expected 6 columns, found 7 | raw=['SYN-S003', '2026-06-22', 'Customer Code 3', '2', '75', '10', 'EXTRA_FIELD']
+2026-12-28T17:07:06Z | WARNING | MALFORMED | line=5 | invoice_id=<blank> | reasons=Row is empty | raw=[]
+2026-12-28T17:07:06Z | INFO | SUMMARY | total_rows=5 | valid_rows=2 | malformed_rows=3 | output_csv=output/validation/t04-structural-malformed-parsed.csv | output_json=<none>

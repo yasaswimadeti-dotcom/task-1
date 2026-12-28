@@ -8,15 +8,16 @@ parity with input/original/mock-input.json.
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 import sys
 
 from parser import main as cli_main
 
 PROJECT_ROOT = Path(__file__).resolve().parent
-ORIGINAL_DIR = PROJECT_ROOT / "input" / "original"
-SYNTHETIC_DIR = PROJECT_ROOT / "input" / "synthetic"
-OUTPUT_DIR = PROJECT_ROOT / "output"
+ORIGINAL_DIR = Path("input/original")
+SYNTHETIC_DIR = Path("input/synthetic")
+OUTPUT_DIR = Path("output")
 VAL_DIR = OUTPUT_DIR / "validation"
 
 
@@ -46,6 +47,7 @@ def _count_log_level(path: Path, marker: str) -> int:
 
 
 def main() -> int:
+    os.chdir(PROJECT_ROOT)
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     VAL_DIR.mkdir(parents=True, exist_ok=True)
 

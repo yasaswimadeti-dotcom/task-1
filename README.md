@@ -1,9 +1,24 @@
 # Swynex Technologies — Python Developer Internship
 ## Curriculum V2 / Task 01: Parse Invoice CSV
 
+![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Zero Dependencies](https://img.shields.io/badge/Dependencies-Standard%20Library%20Only-2ea44f)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 A zero-dependency Python 3 parser that reads invoice CSV files with **explicit type conversion**, enforces documented field constraints without silently replacing missing values, writes clean typed outputs (CSV and optional JSON), and records every malformed row or fatal input error in a structured UTF-8 log.
 
 > **Disclaimer:** All inputs in this repository (`practice-data.csv`, `mock-input.json`, and `input/synthetic/*.csv`) are fictional, synthetic practice files created for a simulated internship exercise. No real client data, personal information, or credentials are included.
+
+---
+
+## Quick Start
+
+```bash
+git clone https://github.com/yasaswimadeti-dotcom/task-1.git
+cd task-1
+python3 run_validation.py
+python3 -m unittest discover -s tests -v
+```
 
 ---
 
@@ -30,9 +45,10 @@ input/synthetic/*.csv            (clearly labeled edge-case test files)
 ## Project Structure
 
 ```text
-swynex-task01-parse-invoice-csv/
-├── README.md
-├── LINKEDIN_POST_DRAFT.md              # Draft explanation post + submission checklist
+task-1/
+├── .gitignore                          # Excludes bytecode, caches, and OS files
+├── LICENSE                             # MIT License
+├── README.md                           # Project documentation & evidence report
 ├── parser.py                           # CLI & library parser (Python stdlib only)
 ├── run_validation.py                   # Runs primary parse + validation suite T01-T05
 ├── validation-template.csv             # Completed test evidence sheet (T01-T05)
