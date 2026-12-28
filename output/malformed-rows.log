@@ -1,0 +1,2 @@
+2026-12-28T17:07:06Z | INFO | Starting parse for input=input/original/practice-data.csv
+2026-12-28T17:07:06Z | INFO | SUMMARY | total_rows=160 | valid_rows=160 | malformed_rows=0 | output_csv=output/parsed-invoices.csv | output_json=output/parsed-invoices.json
