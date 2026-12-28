@@ -1,0 +1,2 @@
+2026-12-28T13:21:57Z | INFO | Starting parse for input=/home/antigravity/swynex-task01-parse-invoice-csv/input/synthetic/does-not-exist.csv
+2026-12-28T13:21:57Z | ERROR | Input CSV file not found: /home/antigravity/swynex-task01-parse-invoice-csv/input/synthetic/does-not-exist.csv

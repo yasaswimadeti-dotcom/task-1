@@ -1,0 +1,3 @@
+2026-12-28T13:21:57Z | INFO | Starting parse for input=/home/antigravity/swynex-task01-parse-invoice-csv/input/synthetic/synthetic-header-only.csv
+2026-12-28T13:21:57Z | WARNING | Input CSV contains header only (0 data rows)
+2026-12-28T13:21:57Z | INFO | SUMMARY | total_rows=0 | valid_rows=0 | malformed_rows=0 | output_csv=/home/antigravity/swynex-task01-parse-invoice-csv/output/validation/t05-header-only-parsed.csv | output_json=<none>

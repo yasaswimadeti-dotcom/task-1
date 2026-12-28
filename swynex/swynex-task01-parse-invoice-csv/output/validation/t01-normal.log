@@ -1,0 +1,2 @@
+2026-12-28T13:21:57Z | INFO | Starting parse for input=/home/antigravity/swynex-task01-parse-invoice-csv/input/original/practice-data.csv
+2026-12-28T13:21:57Z | INFO | SUMMARY | total_rows=160 | valid_rows=160 | malformed_rows=0 | output_csv=/home/antigravity/swynex-task01-parse-invoice-csv/output/validation/t01-normal-parsed.csv | output_json=/home/antigravity/swynex-task01-parse-invoice-csv/output/validation/t01-normal-parsed.json

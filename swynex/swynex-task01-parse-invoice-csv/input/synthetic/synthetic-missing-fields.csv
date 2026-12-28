@@ -1,0 +1,9 @@
+invoice_id,date,customer_code,quantity,unit_price,tax_rate
+SYN-M001,2026-06-01,Customer Code 1,3,120,10
+,2026-06-02,Customer Code 2,2,80,5
+SYN-M003,,Customer Code 3,5,95,8
+SYN-M004,2026-06-04,,4,60,12
+SYN-M005,2026-06-05,Customer Code 5,,150,15
+SYN-M006,2026-06-06,Customer Code 1,1,,7
+SYN-M007,2026-06-07,Customer Code 2,6,210,
+SYN-M002,2026-06-08,Customer Code 3,2,45,0

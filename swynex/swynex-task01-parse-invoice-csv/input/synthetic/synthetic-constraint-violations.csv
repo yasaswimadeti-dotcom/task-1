@@ -1,0 +1,13 @@
+invoice_id,date,customer_code,quantity,unit_price,tax_rate
+SYN-C001,2026-06-10,Customer Code 1,4,49.95,7.5
+SYN-C002,2026-06-11,Customer Code 2,1,200,0
+SYN-C003,2026-02-30,Customer Code 3,2,100,10
+SYN-C004,01/15/2026,Customer Code 4,3,75,5
+SYN-C005,2026-06-12,Customer Code 5,0,50,10
+SYN-C006,2026-06-13,Customer Code 1,-5,50,10
+SYN-C007,2026-06-14,Customer Code 2,2.5,50,10
+SYN-C008,2026-06-15,Customer Code 3,2,-50,10
+SYN-C009,2026-06-16,Customer Code 4,2,NaN,10
+SYN-C010,2026-06-17,Customer Code 5,2,100,125
+SYN-C011,2026-06-18,Customer Code 1,2,100,-2
+SYN-C001,2026-06-19,Customer Code 2,1,90,10
